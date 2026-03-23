@@ -1,0 +1,58 @@
+rank,candidate_name,background,final_score,recommendation,similarity_score,skill_match_score,experience_score,education_score,matched_skills,missing_skills,experience_years_est
+1,Lina Chen,Data Analyst,53.38,Potential Fit,9.64,66.67,100.0,100.0,"communication, database, documentation, etl, excel, leadership, sql, testing","data analysis, statistics, agile, monitoring",3.0
+2,Amina Yusuf,Software Engineer,52.84,Potential Fit,8.1,66.67,100.0,100.0,"agile, communication, database, documentation, etl, sql, statistics, testing","excel, data analysis, leadership, monitoring",5.0
+3,David Kim,Data Analyst,49.91,Needs Review,10.45,58.33,100.0,100.0,"agile, communication, database, documentation, leadership, statistics, testing","excel, sql, data analysis, etl, monitoring",3.0
+4,Yvan Nshimiyimana,Project Manager,49.28,Needs Review,8.66,58.33,100.0,100.0,"agile, communication, database, documentation, excel, leadership, testing","sql, data analysis, statistics, etl, monitoring",4.0
+5,Daniel Lopez,Project Manager,48.89,Needs Review,7.55,58.33,100.0,100.0,"agile, communication, documentation, excel, leadership, monitoring, testing","sql, data analysis, database, statistics, etl",3.0
+6,Rachel Nyambura,Data Analyst,47.18,Needs Review,13.36,50.0,100.0,100.0,"communication, data analysis, database, documentation, excel, monitoring","sql, statistics, agile, leadership, testing, etl",4.0
+7,John Kamau,Business Analyst,46.44,Needs Review,11.25,50.0,100.0,100.0,"agile, communication, documentation, sql, statistics, testing","excel, data analysis, database, leadership, etl, monitoring",4.0
+8,Joyce Namusoke,Business Analyst,46.21,Needs Review,10.61,50.0,100.0,100.0,"communication, data analysis, documentation, excel, leadership, testing","sql, database, statistics, agile, etl, monitoring",6.0
+9,Alex Morgan,Data Analyst,45.65,Needs Review,10.44,66.67,33.33,100.0,"communication, database, documentation, etl, leadership, monitoring, sql, testing","excel, data analysis, statistics, agile",1.0
+10,Dennis Kato,DevOps Engineer,44.75,Needs Review,6.42,50.0,100.0,100.0,"agile, communication, documentation, leadership, monitoring, testing","excel, sql, data analysis, database, statistics, etl",3.0
+11,Rose Tendo,Project Manager,42.96,Needs Review,12.04,41.67,100.0,100.0,"communication, data analysis, documentation, excel, leadership","sql, database, statistics, agile, testing, etl, monitoring",5.0
+12,Samuel Reed,Data Analyst,42.13,Needs Review,10.37,50.0,66.67,100.0,"communication, data analysis, documentation, excel, monitoring, testing","sql, database, statistics, agile, leadership, etl",2.0
+13,Nancy Wanjiku,Project Manager,42.0,Needs Review,9.28,41.67,100.0,100.0,"agile, communication, documentation, monitoring, testing","excel, sql, data analysis, database, statistics, leadership, etl",5.0
+14,Patrick Okello,Business Analyst,41.83,Needs Review,8.79,41.67,100.0,100.0,"communication, documentation, excel, leadership, sql","data analysis, database, statistics, agile, testing, etl, monitoring",8.0
+15,Irene Uwase,Business Analyst,41.8,Needs Review,8.7,41.67,100.0,100.0,"agile, communication, documentation, excel, leadership","sql, data analysis, database, statistics, testing, etl, monitoring",7.0
+16,Jean Bosco,Business Analyst,41.59,Needs Review,8.11,41.67,100.0,100.0,"communication, documentation, excel, leadership, sql","data analysis, database, statistics, agile, testing, etl, monitoring",5.0
+17,Priya Nair,Business Analyst,41.57,Needs Review,8.06,41.67,100.0,100.0,"agile, communication, documentation, excel, leadership","sql, data analysis, database, statistics, testing, etl, monitoring",3.0
+18,Brian Ochieng,Java Developer,41.49,Needs Review,7.83,41.67,100.0,100.0,"communication, database, documentation, sql, testing","excel, data analysis, statistics, agile, leadership, etl, monitoring",5.0
+19,Paul Ndayisaba,Software Engineer,41.31,Needs Review,7.3,41.67,100.0,100.0,"agile, communication, database, documentation, sql","excel, data analysis, statistics, leadership, testing, etl, monitoring",4.0
+20,Nadine Uwimana,DevOps Engineer,41.3,Needs Review,7.28,41.67,100.0,100.0,"agile, communication, documentation, monitoring, testing","excel, sql, data analysis, database, statistics, leadership, etl",3.0
+21,Linda Achieng,Java Developer,40.84,Needs Review,6.68,50.0,66.67,100.0,"agile, communication, documentation, leadership, sql, testing","excel, data analysis, database, statistics, etl, monitoring",2.0
+22,Joel Otieno,Software Engineer,40.81,Needs Review,5.88,41.67,100.0,100.0,"agile, communication, documentation, monitoring, testing","excel, sql, data analysis, database, statistics, leadership, etl",8.0
+23,Jean Bosco,Software Engineer,40.8,Needs Review,5.87,41.67,100.0,100.0,"communication, database, documentation, sql, testing","excel, data analysis, statistics, agile, leadership, etl, monitoring",4.0
+24,Eric Johnson,Java Developer,40.67,Needs Review,5.47,41.67,100.0,100.0,"agile, communication, documentation, etl, testing","excel, sql, data analysis, database, statistics, leadership, monitoring",5.0
+25,Chris Dlamini,DevOps Engineer,40.41,Needs Review,5.45,50.0,66.67,100.0,"agile, communication, documentation, leadership, sql, testing","excel, data analysis, database, statistics, etl, monitoring",2.0
+26,Nathan Gikunda,Data Analyst,38.77,Needs Review,11.48,41.67,66.67,100.0,"communication, data analysis, documentation, etl, excel","sql, database, statistics, agile, leadership, testing, monitoring",2.0
+27,Grace Mutesi,Business Analyst,38.39,Needs Review,9.68,33.33,100.0,100.0,"communication, documentation, leadership, testing","excel, sql, data analysis, database, statistics, agile, etl, monitoring",5.0
+28,Joel Otieno,Data Analyst,38.13,Needs Review,10.38,50.0,33.33,100.0,"communication, documentation, excel, monitoring, sql, testing","data analysis, database, statistics, agile, leadership, etl",1.0
+29,Samuel Reed,Software Engineer,38.12,Needs Review,8.91,33.33,100.0,100.0,"communication, documentation, sql, testing","excel, data analysis, database, statistics, agile, leadership, etl, monitoring",5.0
+30,Amina Yusuf,Project Manager,37.79,Needs Review,7.96,33.33,100.0,100.0,"communication, documentation, leadership, sql","excel, data analysis, database, statistics, agile, testing, etl, monitoring",5.0
+31,Martha Njeri,Java Developer,37.74,Needs Review,7.82,33.33,100.0,100.0,"communication, documentation, leadership, testing","excel, sql, data analysis, database, statistics, agile, etl, monitoring",7.0
+32,Chantal Uwimana,IT Support,37.59,Needs Review,7.4,33.33,100.0,100.0,"communication, documentation, etl, monitoring","excel, sql, data analysis, database, statistics, agile, leadership, testing",4.0
+33,Alex Morgan,Software Engineer,37.5,Needs Review,7.13,33.33,100.0,100.0,"communication, documentation, etl, testing","excel, sql, data analysis, database, statistics, agile, leadership, monitoring",5.0
+34,Alice Mirembe,IT Support,37.44,Needs Review,6.98,33.33,100.0,100.0,"communication, database, documentation, leadership","excel, sql, data analysis, statistics, agile, testing, etl, monitoring",5.0
+35,Maria Silva,IT Support,34.59,Needs Review,9.55,25.0,100.0,100.0,"communication, documentation, leadership","excel, sql, data analysis, database, statistics, agile, testing, etl",4.0
+36,Kevin Patel,IT Support,34.5,Needs Review,9.28,25.0,100.0,100.0,"communication, database, documentation","excel, sql, data analysis, statistics, agile, leadership, testing, etl",5.0
+37,Emmanuel Tchana,IT Support,34.17,Needs Review,8.33,25.0,100.0,100.0,"communication, database, documentation","excel, sql, data analysis, statistics, agile, leadership, testing, etl",6.0
+38,Sonia Das,IT Support,34.16,Needs Review,8.32,25.0,100.0,100.0,"communication, documentation, testing","excel, sql, data analysis, database, statistics, agile, leadership, etl",6.0
+39,Sarah Williams,Java Developer,33.92,Needs Review,7.64,25.0,100.0,100.0,"communication, data analysis, documentation","excel, sql, database, statistics, agile, leadership, testing, etl",3.0
+40,Esther Mensah,Java Developer,33.91,Needs Review,7.6,25.0,100.0,100.0,"communication, documentation, testing","excel, sql, data analysis, database, statistics, agile, leadership, etl",6.0
+41,Claire Mbabazi,IT Support,33.68,Needs Review,6.96,25.0,100.0,100.0,"communication, documentation, leadership","excel, sql, data analysis, database, statistics, agile, testing, etl",4.0
+42,Rose Tendo,Project Manager,33.46,Needs Review,6.31,25.0,100.0,100.0,"communication, documentation, excel","sql, data analysis, database, statistics, agile, leadership, testing, etl",5.0
+43,Victor Asare,Java Developer,33.44,Needs Review,6.27,25.0,100.0,100.0,"agile, communication, documentation","excel, sql, data analysis, database, statistics, leadership, testing, etl",5.0
+44,Paul Ndayisaba,DevOps Engineer,33.33,Needs Review,5.94,25.0,100.0,100.0,"communication, documentation, testing","excel, sql, data analysis, database, statistics, agile, leadership, etl",5.0
+45,Fatima Hassan,Project Manager,33.15,Needs Review,5.42,25.0,100.0,100.0,"communication, documentation, testing","excel, sql, data analysis, database, statistics, agile, leadership, etl",6.0
+46,Yvan Nshimiyimana,Software Engineer,33.14,Needs Review,5.4,25.0,100.0,100.0,"communication, documentation, testing","excel, sql, data analysis, database, statistics, agile, leadership, etl",6.0
+47,Anita Rao,DevOps Engineer,32.97,Needs Review,5.63,33.33,66.67,100.0,"communication, database, documentation, leadership","excel, sql, data analysis, statistics, agile, testing, etl, monitoring",2.0
+48,Esther Mensah,Marketing Specialist,30.43,Needs Review,8.39,16.67,100.0,100.0,"communication, excel","sql, data analysis, database, statistics, agile, leadership, testing, etl",5.0
+49,Linda Achieng,Finance Officer,29.78,Needs Review,6.51,16.67,100.0,100.0,"communication, excel","sql, data analysis, database, statistics, agile, leadership, testing, etl",4.0
+50,Michael Brown,DevOps Engineer,29.3,Needs Review,5.13,16.67,100.0,100.0,"communication, documentation","excel, sql, data analysis, database, statistics, agile, leadership, testing",3.0
+51,Priya Nair,HR Coordinator,29.17,Needs Review,4.76,16.67,100.0,100.0,"communication, documentation","excel, sql, data analysis, database, statistics, agile, leadership, testing",6.0
+52,Nadine Uwimana,Finance Officer,25.79,Needs Review,6.55,16.67,66.67,100.0,"communication, excel","sql, data analysis, database, statistics, agile, leadership, testing, etl",2.0
+53,Samuel Boateng,DevOps Engineer,25.51,Needs Review,6.47,25.0,33.33,100.0,"communication, documentation, testing","excel, sql, data analysis, database, statistics, agile, leadership, etl",1.0
+54,Irene Uwase,Marketing Specialist,22.43,Needs Review,8.39,16.67,33.33,100.0,"communication, excel","sql, data analysis, database, statistics, agile, leadership, testing, etl",1.0
+55,Patrick Okello,HR Coordinator,21.17,Needs Review,4.76,16.67,33.33,100.0,"communication, documentation","excel, sql, data analysis, database, statistics, agile, leadership, testing",1.0
+56,Rachel Nyambura,Graphic Designer,18.22,Needs Review,6.35,0.0,66.67,100.0,,"excel, communication, sql, data analysis, database, statistics, agile, leadership",2.0
+57,Claire Mbabazi,Graphic Designer,18.22,Needs Review,6.35,0.0,66.67,100.0,,"excel, communication, sql, data analysis, database, statistics, agile, leadership",2.0
