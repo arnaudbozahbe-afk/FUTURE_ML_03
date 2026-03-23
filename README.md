@@ -21,7 +21,7 @@ This project builds an end-to-end **AI-powered resume screening system** that au
 ```
 FUTURE_ML_03/
 │
-├── Task3_Resume_Screening_Streamlit.ipynb   # Practical notebook (English)
+├── Task3_Resume_Screening_Streamlit.ipynb   # Practical notebook 
 ├── app.py                                   # Streamlit dashboard — main entry point
 ├── resume_screening_utils.py                # Reusable scoring & matching logic
 ├── role_profiles.csv                        # Role profiles built from Monster dataset
